@@ -1,0 +1,10 @@
+.terraform
+.terraform.*
+terraform.tfvars
+talosconfig
+*.bak
+*backup
+kubeconfig
+secrets.tfvars
+.terragrunt-cache
+.tfstate
